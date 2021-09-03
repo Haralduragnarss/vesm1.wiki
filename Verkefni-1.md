@@ -1,1 +1,0 @@
-Kemur seinna
