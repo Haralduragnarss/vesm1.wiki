@@ -1,0 +1,1 @@
+Hér koma myndir og lýsing á verkefni 1.
