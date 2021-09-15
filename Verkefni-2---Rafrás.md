@@ -6,3 +6,4 @@ Hér eru myndir af loka útkomunni:
 
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/verkefni%202%20-%20rafr%C3%A1s%20ofan%20s%C3%A9%C3%B0.jpeg)
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/verkefni%202%20-%20rafr%C3%A1s%20ne%C3%B0an%20fr%C3%A1.jpeg)
+![](https://github.com/Haralduragnarss/vesm1/blob/main/verkefni%202%20-%20rafr%C3%A1s%20complete.jpeg)
