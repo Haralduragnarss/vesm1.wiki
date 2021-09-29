@@ -31,12 +31,12 @@
 ### 2. Hver er munurinn á nonpolarized (NPD) og polarized (PD) þéttum?
        
        Eins og spurningin gefur til kynna geta þéttar verið non-polarized eða polarized. Polarized þéttir hefur jákvæða skautið tengt í 
-       rafmagnið en neikvæða tengt í jörðina. Non-polarized þéttar geta verið tengdir á annann hvorn háttinn.       
+       rafmagnið en neikvæða tengt í jörðina. Non-polarized þéttar geta verið tengdir á annann hvorn háttinn. Ceramic disc og mylar 
+       filmaðir þéttar eru non-polarized en electrolytic þéttir er polarized.
       
        Tákn þeirra í skýringarmyndum er einnig öðruvísi:
+![](https://github.com/Haralduragnarss/vesm1/blob/main/download%20(1).png)
        
-Capacitors can be either polarized or non-polarized. Put simply, a polarized capacitor has a positive lead which needs to be connected to power, and a negative lead which needs to get connected to ground. Nonpolarized capacitors can be connected any which way.
+### 3. Afhverju er heppilegt að nota rafþéttir með mótor?
 
-Ceramic disc and mylar film capacitors are non-polarized.
-
-Electrolytic capacitors are polarized.
+       Rafþéttar eru notaðir með mótor til að ganga úr skugga um að mótorinn sé að ganga sem best og á hæsta stigi. 
