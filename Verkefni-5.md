@@ -38,5 +38,51 @@
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/download%20(1).png)
        
 ### 3. Afhverju er heppilegt að nota rafþéttir með mótor?
+      
+       Svo að mótorinn fá nógu mikla orku til að taka af stað og til að koma í veg fyrir hljóðtruflanir sem gætu myndast. 
 
-       Rafþéttar eru notaðir með mótor til að ganga úr skugga um að mótorinn sé að ganga sem best og á hæsta stigi. 
+## 5.5 
+
+### 1. Hvað er átt við með free current?
+         
+       Free current er sá straumur sem að mótorinn þarf til að ganga þegar hann er ekki undir neinu stressi.
+
+### 2. Hvað er átt við með stall current?
+
+       Stall current er sá straumur sem að mótorinn dregur þegar að hann hefur verið stoppaður af þeim hlut sem hann er að reyna að 
+       knýja.
+
+## 5.6
+### Upplýsingar um mótorinn:
+### Á hvaða spennusviði vinnur hann?
+Svar: 3v - 12v
+### Hver er hámarkssnúningshraði RPM (m.v. 6V)?
+Svar: 11.500 RPM
+### Hver er lausagangs straumur (free run current) við 6V?
+Svar: 70mA
+### Hver er hámarksstraumur (stall current) við 6V?
+Svar: 800mA
+### Hver er þvermál öxuls?
+Svar: 2mm
+
+## 5.7
+
+### Hugtakið snúningsvægi(torque)
+
+    Snúningsvægi betur þekkt sem torque er aflið sem að myndast þegar að hlutur snýst í hringi. Torque er mjög vel þekkt í bílaheiminum    
+    sem mælieining yfir tog bílsins. Snúningsvægi er í raun og veru línulegur kraftur á brún hrings. 
+
+    Torque er fundið út með eftifarandi jöfnu:
+    afl * lengd = Snúningsvægi 
+
+## 5.8
+
+## Reikningsdæmi: Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?
+  
+   Hér fáum við að vita lengdina(0,5) og aflið(0,1) sem er akkúrat það sem að við þurfum.
+   0,5m * 0,1kg = 0,05 nM
+
+   Það snúningsvægi sem virkar á arminn er 0,05nM
+
+## 5.9 
+
