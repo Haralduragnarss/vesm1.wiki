@@ -86,3 +86,11 @@ Svar: 2mm
 
 ## 5.9 
 
+## 5.10 
+
+## 5.11 Línurit
+
+![](https://github.com/Haralduragnarss/vesm1/blob/main/7.7.2%20Torque%20vs.%20Current%20Draw.png)
+### Línurit útskýrt:
+    Þetta línurit sýnir okkur hversu mikinn straum mótorinn þarf þegar hann er að vinna/toga. Því erfiðari sem að vinnann er fyrir 
+    mótorinn, því meiri straum þarf hann.
