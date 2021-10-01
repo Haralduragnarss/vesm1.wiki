@@ -15,7 +15,8 @@
        Það er gert með því að snúa pólunum við þar sem að mótorinn fær straum.
 
 ## 5.2 Servo mótor
-### Sweep
+### Sweep mótor setur upp á brauðbretti:
+
 
 ## 5.3 Rafþéttar
 
@@ -73,16 +74,16 @@ Svar: 2mm
     sem mælieining yfir tog bílsins. Snúningsvægi er í raun og veru línulegur kraftur á brún hrings. 
 
     Torque er fundið út með eftifarandi jöfnu:
-    afl * lengd = Snúningsvægi 
+    kraftur * lengd = Snúningsvægi 
 
 ## 5.8
 
 ## Reikningsdæmi: Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?
   
    Hér fáum við að vita lengdina(0,5) og aflið(0,1) sem er akkúrat það sem að við þurfum.
-   0,5m * 0,1kg = 0,05 nM
+   Snúningsvæði = kraftur * lengd   
 
-   Það snúningsvægi sem virkar á arminn er 0,05nM
+   Byrjum á að finna aflið(Force):  Force = Þyngd * Hraði  -  F = 0.1kg * 9.8/s2
 
 ## 5.9 
 
