@@ -98,6 +98,7 @@ Svar: 2mm
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/pulley.jpg)
     
 Jafna fyrir þetta dæmi er: afl(5kg) * 4(því böndin eru 4) = 20kg
+Talían getur lyft 20kg
 
 ## 5.10 
 
