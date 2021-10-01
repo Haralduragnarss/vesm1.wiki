@@ -16,9 +16,9 @@
 
 ## 5.2 Servo mótor
 ### Sweep - mótor settur upp á brauðbretti:
-![](https://www.youtube.com/watch?v=NBzzQiKwvSg)
+    https://www.youtube.com/watch?v=NBzzQiKwvSg
 ### Knob - mótor settur upp á brauðbretti:
-![](https://www.youtube.com/watch?v=94-2e96qHKQ)
+    https://www.youtube.com/watch?v=94-2e96qHKQ
 
 ## 5.3 Rafþéttar
 
