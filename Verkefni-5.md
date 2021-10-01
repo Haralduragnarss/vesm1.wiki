@@ -43,6 +43,8 @@
 ### 3. Afhverju er heppilegt að nota rafþéttir með mótor?
       
        Svo að mótorinn fá nógu mikla orku til að taka af stað og til að koma í veg fyrir hljóðtruflanir sem gætu myndast. 
+## 5.4 
+### Það var eitthvað vesen með stepper mótorinn...
 
 ## 5.5 
 
