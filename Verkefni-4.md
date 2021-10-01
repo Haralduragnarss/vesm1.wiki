@@ -3,7 +3,9 @@
 
 Þetta er án efa skemmtilegasta verkefnið hingað til. Það að fá að lóða var virkilega gaman!
 
-Hér eru myndir af ferlinu og svo auðvitað myndskeið af loka útkomunni:
+Hér eru myndir af ferlinu og svo auðvitað linkur á myndskeið af loka útkomunni:
 #
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/Simon%20says.jpeg)
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/Simonn%20saus%20.jpeg)
+
+Linkur á video: https://github.com/Haralduragnarss/vesm1/wiki/Verkefni-5
