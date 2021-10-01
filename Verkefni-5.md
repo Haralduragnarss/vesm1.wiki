@@ -15,8 +15,10 @@
        Það er gert með því að snúa pólunum við þar sem að mótorinn fær straum.
 
 ## 5.2 Servo mótor
-### Sweep mótor setur upp á brauðbretti:
-
+### Sweep - mótor settur upp á brauðbretti:
+![](https://www.youtube.com/watch?v=NBzzQiKwvSg)
+### Knob - mótor settur upp á brauðbretti:
+![](https://www.youtube.com/watch?v=94-2e96qHKQ)
 
 ## 5.3 Rafþéttar
 
@@ -81,12 +83,18 @@ Svar: 2mm
 ## Reikningsdæmi: Armur er 0,5m og neðan á honum er 0,1kg lóð, hvaða snúningsvægi verkar á hann?
   
    Hér fáum við að vita lengdina(0,5) og aflið(0,1) sem er akkúrat það sem að við þurfum.
-   Snúningsvæði = kraftur * lengd   
+   Snúningsvægi(T) = kraftur * lengd   
 
    Byrjum á að finna aflið(Force):  Force = Þyngd * Hraði  -  F = 0.1kg * 9.8/s2
+   F = 0.98N
+   Þannig að snúningsvægi: 0.98 * 0.5 = 0.49Nm
+   T = 0.49Nm
 
 ## 5.9 
-
+## Talíukerfi
+### Hversu þungu lyftir þetta talíukerfi:
+![](https://github.com/Haralduragnarss/vesm1/blob/main/pulley.jpg)
+    Þetta talíukerfi lyftir 
 ## 5.10 
 
 ## 5.11 Línurit
