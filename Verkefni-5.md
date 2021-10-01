@@ -45,9 +45,9 @@
        Svo að mótorinn fá nógu mikla orku til að taka af stað og til að koma í veg fyrir hljóðtruflanir sem gætu myndast. 
 ## 5.4 
 ### Stepper mótor
-    Hér er myndskeið af stepper mótorinum mínum í vinnslu:
+    Hér er myndskeið af stepper mótorinum mínum sem ég setti upp með Arduino í vinnslu:
+    https://studio.youtube.com/video/YwqxYsO2eQI/edit
     
-
 ## 5.5 
 
 ### 1. Hvað er átt við með free current?
@@ -99,7 +99,7 @@ Svar: 2mm
 ### Hversu þungu lyftir þetta talíukerfi:
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/pulley.jpg)
     
-Jafna fyrir þetta dæmi er: afl(5kg) * 4(því böndin eru 4) = 20kg
+Jafnan fyrir þetta dæmi er: afl(5kg) * 4(því böndin eru 4) = 20kg
 Talían getur lyft 20kg
 
 ## 5.10 
