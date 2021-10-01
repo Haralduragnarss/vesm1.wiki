@@ -96,7 +96,9 @@ Svar: 2mm
 ## Talíukerfi
 ### Hversu þungu lyftir þetta talíukerfi:
 ![](https://github.com/Haralduragnarss/vesm1/blob/main/pulley.jpg)
-    Þetta talíukerfi lyftir 
+    Þetta talíukerfi lyftir 20kg
+    5 * 4(því böndin eru 4) = 20kg
+
 ## 5.10 
 
 ## 5.11 Línurit
