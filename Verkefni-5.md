@@ -44,7 +44,9 @@
       
        Svo að mótorinn fá nógu mikla orku til að taka af stað og til að koma í veg fyrir hljóðtruflanir sem gætu myndast. 
 ## 5.4 
-### Það var eitthvað vesen með stepper mótorinn...
+### Stepper mótor
+    Hér er myndskeið af stepper mótorinum mínum í vinnslu:
+    
 
 ## 5.5 
 
@@ -101,6 +103,19 @@ Jafna fyrir þetta dæmi er: afl(5kg) * 4(því böndin eru 4) = 20kg
 Talían getur lyft 20kg
 
 ## 5.10 
+Compound Gear Reduction = Reduction 1 x Reduction 2 = (60 / 12) x (60 / 12) = (5) x (5) = 25
+### Hvert er snúningsvægi út ef snúningsvægi mótors er 1Nm?
+    Snúningvægið finnst með að taka snúningsvægi(torque) mótors og margfalda það með compound gear reduction(25)
+    Compound gear reduction = Reduction 1 x Reduction 2 = (60 / 12) x (60 / 12) = (5) x (5) = 25
+    Snúningsvægi mótors = 1Nm
+    1Nm * 25 = 25Nm
+    Þannig að snúningsvægi út er 25Nm.
+     
+    
+### Hver er snúningshraði út ef snúningshraði mótors er 1000 RPM?
+    Snúningshraðinn finnst með að finna gear reduction sem að er (60 / 12) x (60 / 12) = (5) x (5) = 25
+    Svo er 1000RPM / 25 = 40
+    Snúningshraðinn út er 40RPM
 
 ## 5.11 Línurit
 
