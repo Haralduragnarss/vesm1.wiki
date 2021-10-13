@@ -1,7 +1,7 @@
 ## Padda
 Í þessu verkefni var markmiðið að búa til okkar eigin pöddu! Við tókum kunnáttu okkar alla leið í þessu verkefni. Við byrjuðum á að skipta hlutverkum niður á milli okkar. 
 ### 
-Það sem að ég fékk í hendurnar var að hanna lappirnar, lóða saman víra, græja LED-ljósin. Saman græjuðum við Emmanuel allann mekaníska hlutann í verkefninu, festa lappirnar og setja alla tengingar á milli lappanna og mótorsins.
+Það sem að ég fékk í hendurnar var að hanna lappirnar, lóða saman víra, græja LED-ljósin. Saman græjuðum við Emmanuel allann mekaníska hlutann í verkefninu, festa lappirnar, setja alla tengingar á milli lappanna og mótorsins og svo loka frágang. 
 ###
 Heilt yfir var þetta virkilega skemmtilegt verkefni og það skemmtilegasta hingað til!
 
