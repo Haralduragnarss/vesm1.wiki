@@ -46,7 +46,7 @@
 ## 5.4 
 ### Stepper mótor
     Hér er myndskeið af stepper mótorinum mínum sem ég setti upp með Arduino í vinnslu:
-    https://studio.youtube.com/video/YwqxYsO2eQI/edit
+    https://www.youtube.com/watch?v=YwqxYsO2eQI
     
 ## 5.5 
 
